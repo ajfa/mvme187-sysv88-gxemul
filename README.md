@@ -87,3 +87,7 @@ and the disk and NVRAM in `disk/`.
 
 BSD-3-Clause, see [LICENSE](LICENSE), the same as GXemul, whose files the
 patches change.
+
+## AI assistance
+
+Written with the help of Claude (Anthropic).
